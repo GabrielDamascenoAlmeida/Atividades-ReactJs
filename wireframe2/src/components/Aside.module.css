@@ -1,0 +1,26 @@
+aside {
+    position: relative;
+    display: flex;
+    width: 15%;
+    height: 540px;
+    float: left;
+    flex-direction: column;
+    background-color: rgb(211, 144, 44);
+}
+
+.branca1 {
+    width: 96%;
+    height: 160px;
+    margin: auto;
+    margin-top: 4px;
+    background-color: white;
+}
+
+.branca2 {
+    width: 96%;
+    height: 160px;
+    margin: auto;
+    margin-top: -195px;
+    background-color: white;
+}
+
